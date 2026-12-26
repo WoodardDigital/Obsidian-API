@@ -1,23 +1,6 @@
 # Obsidian Sync client
 
-A Node client for Obsidian Sync, reverse engineered from the Android app (Obsidian 1.16.2), for use
-with your own account and subscription.
-
-## Status
-
-Works against the real service (checked 2026-12-26), on both the old (version 0) and current
-(version 3) encryption schemes: sign-in with 2FA, vault listing and unlock, listing files,
-downloading, uploading (including large multi-piece files), folders, rename and delete. An
-end-to-end test covers these against a disposable vault. The encryption is also verified offline
-against Obsidian's own code, byte for byte.
-
-Live changes made in the Obsidian app arrive while connected. There is also a
-self-hosted server and a two-way folder sync. The folder sync has run against both that server and
-Obsidian's service; the server has not been tried with the real Obsidian app; see [SELF_HOSTING.md](SELF_HOSTING.md). See [VERIFICATION.md](VERIFICATION.md).
-
-Sign-in is rate-limited by the server at roughly 6 attempts per 15 minutes; the CLI stops at 4.
-
-Sign-up is out of scope and was not investigated.
+This was a test of my learning of REA and also something I just wanted to try. 
 
 ## Use
 
@@ -108,3 +91,8 @@ Obsidian publishes its own headless client, `obsidian-headless` on npm (0.0.14 w
 2026-12-26, licence field `UNLICENSED`, homepage obsidian.md). I confirmed only that the package
 exists; I did not install it or check what it covers. If it does what you need, it will track
 protocol changes that this client will not.
+
+# Warning
+
+This might be an issue with the Obsidian Notes TOS.....I didn't check into that but let's just say that you shouldn't be an idiot with this...... Respect the Obsidian notes systems if you run across this. 
+
