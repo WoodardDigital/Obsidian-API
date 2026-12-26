@@ -1,0 +1,11 @@
+{
+  "name": "obsidian-sync-client",
+  "version": "0.1.0",
+  "description": "Client for Obsidian Sync, reverse engineered from Obsidian 1.16.2 for use with your own subscription",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": { "obsidian-sync": "cli.js" },
+  "scripts": { "test": "node --test test/*.test.js", "e2e": "node e2e/run.js" },
+  "license": "MIT",
+  "engines": { "node": ">=22.4.0" }
+}

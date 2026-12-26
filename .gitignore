@@ -1,0 +1,4 @@
+# Obsidian's own APK: needed only for the comparison tests, not redistributed here
+*.apk
+node_modules/
+sync-data/
